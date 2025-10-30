@@ -1,5 +1,6 @@
 # Law Explainer AI Agent  
 An offline AI-powered assistant for explaining laws and constitutional articles in simple language. Built with Python, local LLMs using Ollama and a web UI via Streamlit.
+<img width="1919" height="911" alt="image" src="https://github.com/user-attachments/assets/6416dec1-9379-4f59-977c-82af11e85146" />
 
 ## Why this project  
 Many legal statutes, constitutional articles and rights are written in dense, legal-ese language and are difficult for non-lawyers to understand.  
